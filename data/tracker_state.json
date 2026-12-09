@@ -23,7 +23,7 @@
         "price": 166990,
         "at": "2026-09-26T08:01:13Z"
       },
-      "last_checked_at": "2026-12-08T03:50:57Z",
+      "last_checked_at": "2026-12-09T01:01:43Z",
       "in_stock": false,
       "consecutive_failures": 0,
       "last_alert": {
@@ -71,7 +71,7 @@
         "price": 169990,
         "at": "2026-10-26T20:12:02Z"
       },
-      "last_checked_at": "2026-12-08T03:51:06Z",
+      "last_checked_at": "2026-12-09T01:01:52Z",
       "in_stock": false,
       "consecutive_failures": 0,
       "last_alert": {
@@ -329,13 +329,13 @@
         "ram": "24GB DDR5",
         "display": "16in 2K 165Hz"
       },
-      "last_price": 145199,
+      "last_price": 194788,
       "lowest_seen": {
         "price": 125890,
         "at": "2026-10-08T20:15:55Z"
       },
-      "last_checked_at": "2026-12-08T03:51:12Z",
-      "in_stock": false,
+      "last_checked_at": "2026-12-09T01:02:01Z",
+      "in_stock": true,
       "consecutive_failures": 0,
       "last_alert": {
         "price": 184433,
@@ -343,11 +343,6 @@
         "at": "2026-10-21T19:00:04Z"
       },
       "history": [
-        {
-          "price": 184999,
-          "in_stock": true,
-          "at": "2026-11-03T20:40:47Z"
-        },
         {
           "price": 184999,
           "in_stock": true,
@@ -642,6 +637,11 @@
           "price": 145199,
           "in_stock": false,
           "at": "2026-12-08T03:51:12Z"
+        },
+        {
+          "price": 194788,
+          "in_stock": true,
+          "at": "2026-12-09T01:02:01Z"
         }
       ]
     }
