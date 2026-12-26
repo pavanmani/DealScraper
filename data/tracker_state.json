@@ -23,9 +23,9 @@
         "price": 166990,
         "at": "2026-09-26T08:01:13Z"
       },
-      "last_checked_at": "2026-12-26T09:09:38Z",
+      "last_checked_at": "2026-12-26T19:09:23Z",
       "in_stock": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_alert": {
         "price": 166990,
         "reason": "health",
@@ -71,9 +71,9 @@
         "price": 169990,
         "at": "2026-10-26T20:12:02Z"
       },
-      "last_checked_at": "2026-12-26T09:09:48Z",
+      "last_checked_at": "2026-12-26T19:09:30Z",
       "in_stock": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_alert": {
         "price": 169990,
         "reason": "health",
@@ -334,7 +334,7 @@
         "price": 125890,
         "at": "2026-10-08T20:15:55Z"
       },
-      "last_checked_at": "2026-12-26T09:09:56Z",
+      "last_checked_at": "2026-12-26T19:09:35Z",
       "in_stock": false,
       "consecutive_failures": 0,
       "last_alert": {
@@ -343,11 +343,6 @@
         "at": "2026-10-21T19:00:04Z"
       },
       "history": [
-        {
-          "price": 145199,
-          "in_stock": false,
-          "at": "2026-11-16T23:33:18Z"
-        },
         {
           "price": 145199,
           "in_stock": false,
@@ -642,6 +637,11 @@
           "price": 145199,
           "in_stock": false,
           "at": "2026-12-26T09:09:56Z"
+        },
+        {
+          "price": 145199,
+          "in_stock": false,
+          "at": "2026-12-26T19:09:35Z"
         }
       ]
     }
